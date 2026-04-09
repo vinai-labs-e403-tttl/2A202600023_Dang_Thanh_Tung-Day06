@@ -1,4 +1,4 @@
-# Individual reflection — Đặng Thanh Tung (AI20K001)
+# Individual reflection — Đặng Thanh Tùng (2A202600023)
 
 ## 1. Role
 Core engineer. Phụ trách đưa ra ý tưởng và code luồng agent chính.
